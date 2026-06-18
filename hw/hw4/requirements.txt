@@ -1,0 +1,14 @@
+git+https://github.com/SCUPI-ML/otter-grader-1675.git@master#egg=otter_grader
+datasets
+matplotlib
+numpy
+pandas
+Pillow
+plotly
+pygame
+scikit-learn
+tqdm
+torch
+torchaudio
+torchvision
+transformers
