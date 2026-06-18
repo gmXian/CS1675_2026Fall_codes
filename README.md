@@ -41,7 +41,7 @@ CS1675 课程资料与学生代码仓库。
 ### 1. 克隆仓库
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/gmXian/CS1675_2026Fall_codes.git
 cd CS1675_2026Fall_codes
 ```
 
@@ -78,12 +78,12 @@ pip install -r requirements.txt
 
 | 作业 | 截止日期 | 内容 |
 |------|----------|------|
-| **HW0** (Demo) | 9月27日 11:59 PM | 环境配置 + 提交流程演练 |
-| **HW1** | 9月19日 11:59 PM | 图像变换 + 线性分类 + 数学基础 (线性代数/微积分/概率) |
-| **HW2** | 10月17日 11:59 PM | Kaggle 竞技场 + 线性回归 / MLE vs MAP |
-| **HW3** | 11月7日 11:59 PM | 反向传播 + Adam/AdamW 优化器 |
-| **HW4** | 11月21日 11:59 PM | DNA/音频分类 + ResNet & Transformer 论文阅读 |
-| **HW5** | (未标注) | LLM 微调 (Qwen2.5-0.5B-Instruct) |
+| **HW0** (Demo) | 暂无 | 环境配置 + 提交流程演练 |
+| **HW1** | 暂无 | 图像变换 + 线性分类 + 数学基础 (线性代数/微积分/概率) |
+| **HW2** | 暂无  | Kaggle 竞技场 + 线性回归 / MLE vs MAP |
+| **HW3** | 暂无  | 反向传播 + Adam/AdamW 优化器 |
+| **HW4** | 暂无  | DNA/音频分类 + ResNet & Transformer 论文阅读 |
+| **HW5** | 暂无 | LLM 微调 (Qwen2.5-0.5B-Instruct) |
 
 ### 各作业详细内容
 
@@ -138,32 +138,26 @@ pip install -r requirements.txt
 
 ### 2. 提交方式
 
+作业使用 [Blackboard](https://pibb.scu.edu.cn/) 进行批改。
+
 | 部分 | 平台 | 格式 |
 |------|------|------|
-| 书面题 (Written) | Gradescope | 单个 PDF，**每题另起一页** |
-| 编程题 (Coding) | Gradescope | `.ipynb` 文件，通过 Otter Grader 批改 |
+| 书面题 (Written) | 未定 | 单个 PDF，**每题另起一页** |
+| 编程题 (Coding) | 未定 | `.ipynb` 文件 |
 
 - 部分作业需附带模型文件（如 `classifier.joblib`），**不可更改模型文件名**
 - **不要修改随机种子**
 - 提交前确保 `save_models=True` 已设置
 
-### 3. Slip Day 政策
 
-- 迟交规则参见课程网站 Syllabus（`scupi-ml.org/fa26/syllabus/#slip-days`）
-- **超出 Slip Day 政策的迟交一律不接受**
-- 建议提前数小时提交，避免最后时刻的意外问题
-
-### 4. 作答规范
+### 3. 作答规范
 
 - HW3 / HW4 书面部分：自由回答题控制在 **1-3 句话**，强烈不建议超长回答
 - HW4 强调：重点在于培养**有方法地阅读研究论文**的能力（问题 → 现有方案 → 贡献 → 方法 → 局限），而非记忆细节
 
-### 5. Google Colab 环境
 
-- 所有编程作业需兼容 **Google Colab**，路径统一为 `cs1675/hw/hwX`
-- 每个 notebook 顶部有 Colab 挂载 Google Drive 的配置代码
 
-### 6. HW5 特别限制
+### 4. HW5 特别限制
 
 | 可以修改 | 不可修改 |
 |----------|----------|
@@ -174,11 +168,3 @@ pip install -r requirements.txt
 
 ---
 
-## 作业提交
-
-作业使用 [Blackboard](https://pibb.scu.edu.cn/) 进行批改。详细提交说明请参阅课程网站。
-
-## 参考资源
-
-- [课程网站](https://scupi-ml.org/fa26/)
-- [CS189 (UC Berkeley) - 原版课程](https://www.eecs189.org/)
